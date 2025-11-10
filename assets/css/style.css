@@ -203,6 +203,71 @@ header .navbar ul li a:hover {
   }
 }
 
+/* Effet de survol doux avec lumière */
+header .navbar ul li a {
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+header .navbar ul li a:hover {
+  color: #011aff;
+  border-bottom: 0.2rem solid #011aff;
+  box-shadow: 0 2px 10px rgba(1, 26, 255, 0.2);
+}
+
+/* Animation d'apparition fluide */
+header .navbar ul li {
+  opacity: 0;
+  transform: translateY(-15px);
+  animation: fadeInNav 0.6s forwards;
+}
+
+header .navbar ul li:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+header .navbar ul li:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+header .navbar ul li:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+header .navbar ul li:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+header .navbar ul li:nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+header .navbar ul li:nth-child(6) {
+  animation-delay: 0.6s;
+}
+
+header .navbar ul li:nth-child(7) {
+  animation-delay: 0.7s;
+}
+
+@keyframes fadeInNav {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation légère sur le menu hamburger */
+#menu {
+  transition: transform 0.4s ease;
+}
+
+#menu:hover {
+  transform: scale(1.2) rotate(10deg);
+  color: #011aff;
+}
+
+
 /* hamburger icon ends */
 
 /* hero section starts*/
@@ -291,7 +356,8 @@ header .navbar ul li a:hover {
   transition: 0.5s;
   color: #fff;
   background: #5b38f7;
-  box-shadow: 0px 5px 18px #5b38f7;;
+  box-shadow: 0px 5px 18px #5b38f7;
+  ;
   font-family: "Nunito", sans-serif;
 }
 
@@ -805,7 +871,7 @@ header .navbar ul li a:hover {
   height: 4.5rem;
   width: 100%;
   padding-left: 1rem;
-  background:  rgb(58, 155, 247);
+  background: rgb(58, 155, 247);
 }
 
 .work .box-container .box .content .tag h3 {
