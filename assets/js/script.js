@@ -42,7 +42,7 @@ $(document).ready(function () {
         event.preventDefault(); // empêcher le rechargement de la page
 
         // Initialisation EmailJS avec ta clé publique
-        emailjs.init("IKNKZYt4Eg0eQyEiK"); // <-- ta vraie clé publique
+        emailjs.init("s3CfNj3IUG83Va3kd"); // <-- ta vraie clé publique
 
         // Envoi du mail via ton service et template configuré
         emailjs.sendForm('service_e2beisl', 'template_ismael', '#contact-form')
